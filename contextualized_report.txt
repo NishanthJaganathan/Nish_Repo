@@ -1,0 +1,970 @@
+{
+  "contextualized_issue_keys": [
+    "HPXWC-41332",
+    "HPXWC-41333",
+    "HPXWC-41334",
+    "HPXWC-41335",
+    "HPXWC-41336",
+    "HPXWC-41338",
+    "HPXWC-41339",
+    "HPXWC-41341",
+    "HPXWC-41342",
+    "HPXWC-42280",
+    "HPXWC-42281",
+    "HPXWC-42282",
+    "HPXWC-42283",
+    "HPXWC-42284",
+    "HPXWC-42285",
+    "HPXWC-42286",
+    "HPXWC-42287",
+    "HPXWC-42288",
+    "HPXWC-42291",
+    "HPXWC-42292",
+    "HPXWC-42293"
+  ],
+  "processed_batches": [
+    {
+      "batch_number": 1,
+      "timestamp": "2026-07-21T09:15:47.186839+00:00",
+      "total_issues": 4,
+      "ticket_ids": [
+        "HPXWC-42293",
+        "HPXWC-42292",
+        "HPXWC-42291",
+        "HPXWC-42288"
+      ],
+      "jira_summaries": [
+        {
+          "key": "HPXWC-42293",
+          "Jira ID": 9156634,
+          "Issue Key": "HPXWC-42293",
+          "Issue Type": "Story",
+          "Summary": "Verify Managibility- Audio",
+          "Description": "The Managibility feature for HPX has been implemented. Verification is required to ensure the following registry keys are correctly bound:  \n- AI Noise Removal: HKEY_LOCAL_MACHINE\\SOFTWARE\\HPHP App\\AudioAINR  \n- Noise Reduction: HKEY_LOCAL_MACHINE\\SOFTWARE\\HPHP App\\AudioNR  \n- Mic Modes: HKEY_LOCAL_MACHINE\\SOFTWARE\\HPHP App\\AudioMicModes  \n- Presets: HKEY_LOCAL_MACHINE\\SOFTWARE\\HPHP App\\AudioPresets  \n- Equalizer: HKEY_LOCAL_MACHINE\\SOFTWARE\\HPHP App\\AudioEqualizer  \nTesting results are to be documented in a shared Excel sheet.",
+          "Contextualized Notes": "Verification of audio registry keys in HPX, with results to be documented. Comments reference testing, minor bugs, related builds, and pull requests.",
+          "Relationships": {
+            "Epic Link": "HPXWC-42000",
+            "Children": "NA"
+          },
+          "Traceability": {
+            "Reporter": "NA",
+            "Assignee": "NA",
+            "Created": "2026-02-23 15:31:56",
+            "Updated": "2026-05-27 12:47:42"
+          },
+          "Metadata": {
+            "Status": "Closed",
+            "Priority": "NA",
+            "Story Points": 5.0,
+            "Fix Version": "NA"
+          },
+          "Technical Details": "Registry key binding for audio features.",
+          "Acceptance Criteria": "All listed registry keys are correctly bound and verified; results documented.",
+          "Engineering Context": "Audio feature verification and registry integration."
+        },
+        {
+          "key": "HPXWC-42292",
+          "Jira ID": 9155539,
+          "Issue Key": "HPXWC-42292",
+          "Issue Type": "Bug",
+          "Summary": "[SFT_MPH][OTA][SystemControl] Showing wrong mode name for System control card when we navigate from any other modules",
+          "Description": "The System control card displays \"Smart sense\" instead of \"Balanced\" mode after navigation from other modules to PC Device.",
+          "HW/SW spec": {
+            "myHP/HPX version": "54.52607.1642.0",
+            "Fusion driver": "1.85.4367.0",
+            "HPA driver": "255.255.0.1",
+            "HW Platform": "Turbined PV",
+            "Form Factor": "NB",
+            "OS version": "Win 11 Pro 26200"
+          },
+          "Repro steps": [
+            "Install released Prod store build",
+            "Update HP app from MS store",
+            "Launch HP App",
+            "Navigate to System control",
+            "Select Balanced mode",
+            "Navigate back to PC Device",
+            "Navigate to other module and back",
+            "Observe mode name issue"
+          ],
+          "Expected result": "System control card should show selected mode name.",
+          "Actual result": "System control card shows incorrect mode name.",
+          "Additional Info": {
+            "Repro rate": "5/5",
+            "Work around": "NA",
+            "Figma Link": "NA",
+            "Attachment": "Yes"
+          },
+          "Contextualized Notes": "Bug with mode name display after navigation; fixed in later build.",
+          "Relationships": {
+            "Epic Link": "HPXWC-41607",
+            "Children": "NA"
+          },
+          "Traceability": {
+            "Reporter": "NA",
+            "Assignee": "NA",
+            "Created": "2026-02-23 11:59:36",
+            "Updated": "2026-04-13 03:54:40"
+          },
+          "Metadata": {
+            "Status": "Closed",
+            "Priority": "Medium",
+            "Story Points": 3.0,
+            "Fix Version": "NA"
+          },
+          "Technical Details": "UI mode name mapping after navigation.",
+          "Acceptance Criteria": "Mode name displays correctly after navigation.",
+          "Engineering Context": "UI bug in System control card."
+        },
+        {
+          "key": "HPXWC-42291",
+          "Jira ID": 9155530,
+          "Issue Key": "HPXWC-42291",
+          "Issue Type": "Story",
+          "Summary": "Add OnLoad event in AnalyticsWrapper",
+          "Description": "Add enableOnLoadEvents if mfe has AnalyticsWrapper component.",
+          "Contextualized Notes": "Addition of OnLoad event to AnalyticsWrapper for improved analytics tracking; related pull request merged.",
+          "Relationships": {
+            "Epic Link": "HPXWC-42243",
+            "Children": "NA"
+          },
+          "Traceability": {
+            "Reporter": "NA",
+            "Assignee": "NA",
+            "Created": "2026-02-23 11:40:47",
+            "Updated": "2026-03-03 14:38:49"
+          },
+          "Metadata": {
+            "Status": "Closed",
+            "Priority": "Medium",
+            "Story Points": 2.0,
+            "Fix Version": "NA"
+          },
+          "Technical Details": "AnalyticsWrapper component event integration.",
+          "Acceptance Criteria": "OnLoad event triggers if AnalyticsWrapper is present.",
+          "Engineering Context": "Analytics instrumentation enhancement."
+        },
+        {
+          "key": "HPXWC-42288",
+          "Jira ID": 9155506,
+          "Issue Key": "HPXWC-42288",
+          "Issue Type": "Bug",
+          "Summary": "[SFT_MPH][OTA][AudioControl] \"APM\" notification is not triggering after ending teams call",
+          "Description": "\"Advanced personal mode\" notification does not trigger in Turbined PV unit after ending Teams call.",
+          "HW/SW spec": {
+            "myHP/HPX version": "54.52607.1642.0",
+            "Fusion driver": "1.85.4367.0",
+            "HPA driver": "255.255.0.1",
+            "HW Platform": "Turbined PV",
+            "Form Factor": "NB",
+            "OS version": "Win 11 Pro 26200"
+          },
+          "Repro steps": [
+            "Install released Prod store build",
+            "Update HP app from MS store",
+            "Launch HP App",
+            "Navigate to Audio card",
+            "Attend and end Teams call",
+            "Observe for notification"
+          ],
+          "Expected result": "Notification should trigger after call ends.",
+          "Actual result": "Notification does not trigger.",
+          "Additional Info": {
+            "Repro rate": "5/5",
+            "Work around": "NA",
+            "Figma Link": "NA",
+            "Attachment": "NA"
+          },
+          "Contextualized Notes": "Bug with missing notification after Teams call; fixed in later build.",
+          "Relationships": {
+            "Epic Link": "HPXWC-43889",
+            "Children": "NA"
+          },
+          "Traceability": {
+            "Reporter": "NA",
+            "Assignee": "NA",
+            "Created": "2026-02-23 11:01:52",
+            "Updated": "2026-04-29 10:25:02"
+          },
+          "Metadata": {
+            "Status": "Closed",
+            "Priority": "Medium",
+            "Story Points": 3.0,
+            "Fix Version": "NA"
+          },
+          "Technical Details": "Notification trigger logic after Teams call.",
+          "Acceptance Criteria": "Notification triggers as expected after call ends.",
+          "Engineering Context": "Audio notification bug."
+        }
+      ]
+    },
+    {
+      "batch_number": 2,
+      "timestamp": "2026-07-21T09:17:18.260950+00:00",
+      "total_issues": 5,
+      "ticket_ids": [
+        "HPXWC-41342",
+        "HPXWC-41341",
+        "HPXWC-41339",
+        "HPXWC-41338",
+        "HPXWC-41336"
+      ],
+      "jira_summaries": [
+        {
+          "key": "HPXWC-41342",
+          "Issue Id": 8806003,
+          "Issue Key": "HPXWC-41342",
+          "Issue Type": "Bug",
+          "Summary": "[SFT_MPH][PenControl][Commercial][SIO2439997] Wacom driver is not available through windows update for CashmereXI/Merino 13X units",
+          "Description": "Long Description:  Wacom driver is not available through windows update for CashmereXI/Merino13X units  HW/SW spec:  myHP/HPX version: HPX STG v. 53.42601.121.0  UI Toolkit version: 2.0.39  HW Platform: Cashmere XI/Merino13X  Form Factor: NB  OS version: Win11 24H2  Repro steps:  1. Uninstall the pen settings service from Windows control panel  2. Do windows update for latest Wacom driver  3. Check for Wacom driver through windows update. -> Issue (Wacom driver is not updated from WU)  Expected result:  Wacom driver should be updated via WU  Actual result:  Wacom driver is not updated via WU  Additional Info:  Repro rate: 100%  Work around: NA  Figma Link: NA",
+          "Contextualized Notes": "This issue tracks the unavailability of the Wacom driver via Windows Update for specific HP platforms, with repeated confirmations in comments that the problem persists and is a blocker for OTA testing, though partial resolution was achieved for some platforms.",
+          "Relationships": "Epic Link: HPXWC-41910  Children: NA",
+          "Traceability": "Reporter: NA  Assignee: NA  Created: 2026-01-14 05:59:38  Updated: 2026-04-01 05:36:48",
+          "Metadata": "Status: Closed  Priority: High  Story Points: 1.0"
+        },
+        {
+          "key": "HPXWC-41341",
+          "Issue Id": 8805731,
+          "Issue Key": "HPXWC-41341",
+          "Issue Type": "Story",
+          "Summary": "[Gestures][Himax] [Service] Enable Gesture Algorithm state while initialization - Elevated Mode",
+          "Description": "We need to enable gesture detection algorithm in the himax library during initialization.  This is to replicate the behavior of:  0 - Set Algorithm state  in the himax test app.  We need to use the API that performs this action and call it from the initialization routine from gesture service.  This operation is performed in the cloned story.  In this story we would perform this action in elevated mode.  Message from Himax team: NA",
+          "Contextualized Notes": "This story is about enabling the gesture detection algorithm in the Himax library during initialization, specifically requiring elevated permissions, with confirmation from the vendor that admin mode is needed.",
+          "Relationships": "Epic Link: HPXWC-29494  Children: NA",
+          "Traceability": "Reporter: NA  Assignee: NA  Created: 2026-01-14 04:49:36  Updated: 2026-04-30 23:37:02",
+          "Metadata": "Status: Closed  Priority: NA  Story Points: 3.0"
+        },
+        {
+          "key": "HPXWC-41339",
+          "Issue Id": 8805724,
+          "Issue Key": "HPXWC-41339",
+          "Issue Type": "Bug",
+          "Summary": "[SIO2457271] The adjust '10ban EQ' without function in HPX/Audio.",
+          "Description": "Long Description:  NA  Platform: YaoMing_26C1_ARL&MTL  Stage: SI  ARL&MTL BIOS: B.04  ARL EC: 31.07  MTL EC: 32.07  OS: Win 11 Home&Pro 25H2(26200.7462)  Build ID: 26WW1YMZ6ad#SAB2#DAB2  Test units: SKU2#1DQ,SKU3#1KR  Fail units: SKU2#1DQ,SKU3#1KR  Fail Rate: 2 out of 2 units  Fail Frequency: 6 out of 6 times  Adhoc/Non-Adhoc: Non-Adhoc  Expected results: The adjust '10ban EQ' have function in HPX/Audio.  Description:  1. Please check the attached Video.  2. How to recover: NA  3. HPX Version: 52.52552.14292  Steps to Reproduce:  1. Flash BIOS B.04 and DL ad image by GM way.  2. Launch HPX and click Audio.  3. Launch media player play music.  4. Adjust '10ban EQ' in HPX/Audio, the music playing is not affected. -> issue",
+          "Contextualized Notes": "This bug reports that adjusting the '10ban EQ' in HPX/Audio has no effect on music playback, with comments indicating the issue may be fixed in newer builds and requests for retesting.",
+          "Relationships": "Epic Link: HPXWC-43889  Children: NA",
+          "Traceability": "Reporter: NA  Assignee: NA  Created: 2026-01-14 04:04:48  Updated: 2026-04-30 16:32:54",
+          "Metadata": "Status: Blocked  Priority: Medium"
+        },
+        {
+          "key": "HPXWC-41338",
+          "Issue Id": 8805615,
+          "Issue Key": "HPXWC-41338",
+          "Issue Type": "Bug",
+          "Summary": "[SIO2457265] The '10ban EQ' not disable in HPX/Audio after insert Type-C headset.",
+          "Description": "Long Description:  NA  Platform: YaoMing_26C1_ARL&MTL  Stage: SI  ARL&MTL BIOS: B.04  ARL EC: 31.07  MTL EC: 32.07  OS: Win 11 Home&Pro 25H2(26200.7462)  Build ID: 26WW1YMZ6ad#SAB2#DAB2  Test units: SKU2#1DQ,SKU3#1KR  Fail units: SKU2#1DQ  Fail Rate: 1 out of 2 units  Fail Frequency: 2 out of 30 times  Adhoc/Non-Adhoc: Non-Adhoc  Expected results: The '10ban EQ' was disable in HPX/Audio after insert Type-C headset.  Description:  1. Please check the attached Video.  2. How to recover: NA  3. HPX Version: 52.52552.14292  Steps to Reproduce:  1. Flash BIOS B.04 and DL ad image by GM way.  2. Launch HPX and click Audio.  3. After insert Type-C headset, the '10ban EQ' not disable. -> issue",
+          "Contextualized Notes": "This bug describes that the '10ban EQ' control in HPX/Audio is not disabled after inserting a Type-C headset, with comments confirming a fix in a later build and requests for validation.",
+          "Relationships": "Epic Link: HPXWC-41594  Children: NA",
+          "Traceability": "Reporter: NA  Assignee: NA  Created: 2026-01-14 04:04:46  Updated: 2026-03-16 17:28:36",
+          "Metadata": "Status: Closed  Priority: High  Fix Version: 2026.02.A"
+        },
+        {
+          "key": "HPXWC-41336",
+          "Issue Id": 8805080,
+          "Issue Key": "HPXWC-41336",
+          "Issue Type": "Story",
+          "Summary": "[SRO1.5] Review travel power saver requirement for AMD and QCM",
+          "Description": "Review travel power saver requirement for AMD and QCM",
+          "Contextualized Notes": "This story involves reviewing and analyzing the feasibility of travel power saver requirements for AMD and QCM platforms, with progress dependent on sensor information.",
+          "Relationships": "Epic Link: HPXWC-41323  Children: NA",
+          "Traceability": "Reporter: NA  Assignee: NA  Created: 2026-01-14 04:03:10  Updated: 2026-01-20 10:14:49",
+          "Metadata": "Status: Closed  Priority: NA  Story Points: 3.0"
+        }
+      ]
+    },
+    {
+      "batch_number": 3,
+      "timestamp": "2026-07-21T09:18:27.535182+00:00",
+      "total_issues": 4,
+      "ticket_ids": [
+        "HPXWC-42287",
+        "HPXWC-42286",
+        "HPXWC-42285",
+        "HPXWC-42284"
+      ],
+      "jira_summaries": [
+        {
+          "key": "HPXWC-42287",
+          "Jira ID": "9154761",
+          "Issue Key": "HPXWC-42287",
+          "Summary": "[Performance] Initialization process of the pcsystemcontrol module",
+          "Description": "The initialization process of the native view pcsystemcontrol begins with the resolution of the flags in the NA.filters.ts file, which is connected to the customResolvers that correspond to each flag.\n\nLogic does not lead to the System Control Factory, which divides into commercial and non-commercial. In the case of commercial, it leads to this loop which can take more than 3 or 4 seconds.\n\nThe logic applied to the filters must be as efficient and agile as possible so as not to impact the module's startup, since this indirectly affects the resolution of other flags.\n\nTest Summary: Validate on a machine that meets the commercial logic and verify the aggregated performance logs.\n\nObserved: customResolver.getSystemControlSupport 3156.00 ms, Slow operation time.\n\nHW/SW spec:\n- myHP/HPX version: NA\n- UI Toolkit version: NA\n- Fusion driver: NA\n- HPA driver: NA\n- HW Platform: NA\n- Form Factor: NA\n- OS version: NA\n\nRepro steps:\n1. Install\n2. Launch\n3. Verify performance logs with slow operation\n\nExpected result:\n- Response time should be reduced to a maximum of 500ms or less (max 1s)\n\nActual result:\n- Delay in the completion of flag resolution and impact on device card loading\n\nAdditional Info:\n- Repro rate: 6/10\n- Work around: NA\n- Figma Link: NA\n\nContextualized Notes: This issue investigates slow initialization in the pcsystemcontrol module, where flag resolution and system control support checks cause startup delays. Comments confirm ongoing performance improvement work and root cause analysis, with logs and attachments provided for both commercial and consumer scenarios.\n\nRelationships:\n- Epic Link: APPWIN-3944\n- Children: NA\n\nTraceability:\n- Reporter: NA\n- Assignee: NA\n- Created: 2026-02-23 10:24:35\n- Updated: 2026-02-23 10:25:44\n\nMetadata:\n- Status: Closed\n- Priority: Medium\n- Story Points: 3.0\n\n- Technical Details: Initialization logic in pcsystemcontrol module, performance bottleneck in flag resolution, customResolver loop, impact on startup time.\n- Acceptance Criteria: Startup time for pcsystemcontrol module must not exceed 1 second; flag resolution must be optimized.\n- Engineering Context: Performance optimization, asynchronous initialization, flag resolution efficiency."
+        },
+        {
+          "key": "HPXWC-42286",
+          "Jira ID": "9154634",
+          "Issue Key": "HPXWC-42286",
+          "Summary": "[SFT_MPH][DisplayControl] Advanced display settings shows on unsupported platform while we click on Restore default button",
+          "Description": "Advanced display settings shows on unsupported platform while we click on Restore default button.\n\nHW/SW spec:\n- myHP/HPX version: 54.52607.1642.0\n- UI Toolkit version: 2.0.39\n- Fusion driver: NA\n- HPA driver: NA\n- HW Platform: Herbie/Deso\n- Form Factor: NB\n- OS version: Dash to win 11 pro\n\nRepro steps:\n1. Launch the HPX application\n2. Navigate to display control module\n3. Click on Restore default button\n4. Observe that Advanced display settings is shown – Issue\n\nExpected result:\n- Advanced display settings should not show on unsupported platform while we click on Restore default button.\n\nActual result:\n- Advanced display settings shows on unsupported platform while we click on Restore default button\n\nAdditional Info:\n- Repro rate: 5/5\n- Work around: NA\n- Figma Link: NA\n\nContextualized Notes: This bug describes an issue where advanced display settings appear on unsupported platforms after clicking \"Restore default.\" Comments indicate the issue could not be reproduced on newer builds, and the fix was verified as not needed.\n\nRelationships:\n- Epic Link: HPXWC-41779\n- Children: NA\n\nTraceability:\n- Reporter: NA\n- Assignee: NA\n- Created: 2026-02-23 09:33:24\n- Updated: 2026-03-23 07:08:49\n\nMetadata:\n- Status: Closed\n- Priority: Medium\n- Story Points: 0.0\n\n- Technical Details: Display control module, platform support check, Restore default button logic.\n- Acceptance Criteria: Advanced display settings must not be shown on unsupported platforms.\n- Engineering Context: UI logic validation, platform compatibility."
+        },
+        {
+          "key": "HPXWC-42285",
+          "Jira ID": "9154047",
+          "Issue Key": "HPXWC-42285",
+          "Summary": "[SIO2465992] Cannot turn on 'Screen time' & 'Screen distance' in HPX.",
+          "Description": "Intermittent failure to enable \"Screen time\" and \"Screen distance\" features in HPX, with recovery possible by relaunching the app.\n\nPlatform: Niklas\nStage: SI\nOS: Win11 26H1(28000.1)\nBuild ID: 26WW0NIZRab#SABA#DABA\nBIOS: A.03\nFail rate: 1 out of 2 units\nFail time: 2 out of 20 times\nTest units: B61-FBH\nHPX: 52.52602.670\nAdhoc/Non-Adhoc: Non Adhoc\n\nSteps to Reproduce:\n1. GM latest image, went through OOBE and boot into OS.\n2. Open HPX with connecting internet.\n3. Select Device -> Well-being.\n4. Try turn on 'Screen time' & 'Screen distance'.\n5. Found cannot turn on them.\n\nContextualized Notes: This bug reports intermittent failure to enable \"Screen time\" and \"Screen distance\" features in HPX, with recovery possible by relaunching the app. Comments show the issue could not be reproduced in later builds and the ticket was closed after verification.\n\nRelationships:\n- Epic Link: HPXWC-41607\n- Children: NA\n\nTraceability:\n- Reporter: NA\n- Assignee: NA\n- Created: 2026-02-23 08:03:27\n- Updated: 2026-04-13 03:54:57\n\nMetadata:\n- Status: Closed\n- Priority: Medium\n\n- Technical Details: Feature enablement logic, intermittent failure, recovery by relaunch.\n- Acceptance Criteria: \"Screen time\" and \"Screen distance\" features must be reliably enabled.\n- Engineering Context: Feature toggling, reliability, user experience."
+        },
+        {
+          "key": "HPXWC-42284",
+          "Jira ID": "9153754",
+          "Issue Key": "HPXWC-42284",
+          "Summary": "[SFT_MPH][TaskGroup][Seconduser] Create new has no response upon clicking on second user account",
+          "Description": "If we click create new capture your group popup should trigger but when we log into other local account, it is not responding. Also TaskGroups.exe also not starting.\n\nHW/SW spec:\n- myHP/HPX version: 54.52607.1642.0\n- UI Toolkit version: 2.0.39\n- Fusion driver: 1.85.4367.0\n- HW Platform: Trekker\n- Form Factor: NB\n- OS version: Win11 25H2\n\nRepro steps:\n1. Install HPX build in admin account\n2. Launch it (At least until taskgroups)\n3. Create other OS account then login to that\n4. Launch HPX and navigate to TaskGroups module\n5. Click on Create new button\n6. Observe no response – Issue and go to Task manager and check for TaskGroups.exe\n7. The exe also not starting – Issue\n\nExpected result:\n- Create new button should work on clicking\n\nActual result:\n- Create new button has no response upon clicking on Second user account\n\nAdditional Info:\n- Repro rate: 100%\n- Work around: NA\n- Figma Link: NA\n\nContextualized Notes: This bug details a failure to launch the \"Create new\" popup and TaskGroups.exe for second user accounts. Comments confirm the issue was fixed, merged to main, and verified in the 3A RC build.\n\nRelationships:\n- Epic Link: HPXWC-41906\n- Children: NA\n\nTraceability:\n- Reporter: NA\n- Assignee: NA\n- Created: 2026-02-23 07:04:59\n- Updated: 2026-02-26 06:21:38\n\nMetadata:\n- Status: Closed\n- Priority: High\n- Story Points: 3.0\n- Fix Version: 2026.03.A\n\n- Technical Details: TaskGroups module, multi-user account handling, process startup failure.\n- Acceptance Criteria: \"Create new\" button must trigger popup and TaskGroups.exe must start for all user accounts.\n- Engineering Context: Multi-user support, process management, UI responsiveness."
+        }
+      ]
+    },
+    {
+      "batch_number": 4,
+      "timestamp": "2026-07-21T09:21:29.949090+00:00",
+      "total_issues": 4,
+      "ticket_ids": [
+        "HPXWC-41335",
+        "HPXWC-41334",
+        "HPXWC-41333",
+        "HPXWC-41332"
+      ],
+      "jira_summaries": [
+        {
+          "key": "HPXWC-41335",
+          "Jira ID": 8805554,
+          "Issue Key": "HPXWC-41335",
+          "Issue Type": "Bug",
+          "Priority": "Medium",
+          "Status": "Closed",
+          "Summary": "[UI][STG] The content in AIC module is different with the figma design.",
+          "Description": "Figma Link: NA",
+          "Steps to Reproduce": [
+            "1. Install the STG build 53.42601.121.0.",
+            "2. Launch HPX app.",
+            "3. Check the AIC module."
+          ],
+          "Expected Results": "The content in AIC module should be same as the figma design.",
+          "Actual Results": "In AIC module, there is no suggested search terms below the search box.",
+          "Workaround": "NA",
+          "Other Information": "NA",
+          "Test Configuration": [
+            "1. OS Version: ENU Win10 Pro 64bit 22H2 19045",
+            "2. Build #: HP.HPX_53.42601.121.0_x64.msixbundle_Windows10_PreinstallKit",
+            "3. Printer (model) name: NA",
+            "4. Printer Firmware: NA",
+            "5. Printer connection: NA",
+            "6. Network Environment: Office network",
+            "7. Test server: Prod"
+          ],
+          "Attachments": "Screen shot/Videos: NA; App log: NA; Others: NA",
+          "Comments": [
+            {
+              "Author": "NA",
+              "Created": "2026-01-21T07:26:38.274+0000",
+              "Body": "[SFT_MPH] Tested with the latest ITG v.53.22603.74.0 with Hawkings2 fusion, the issue is not reproducible. Hence, we are closing the issue. PFA: NA cc: NA"
+            }
+          ],
+          "Custom Fields": [
+            {
+              "customfield_11703": "Proxy to Checklist Tasks"
+            },
+            {
+              "customfield_10605": "3 Medium"
+            },
+            {
+              "customfield_43736": "*"
+            },
+            {
+              "customfield_43751": "open"
+            },
+            {
+              "customfield_12900": "Regression - Manual"
+            },
+            {
+              "customfield_21600": "SysCtrl - Astra"
+            },
+            {
+              "customfield_22300": "Active"
+            },
+            {
+              "customfield_49800": "No"
+            },
+            {
+              "customfield_10006": "HPXWC-38838"
+            },
+            {
+              "customfield_10009": "1|ib22zk:"
+            },
+            {
+              "customfield_24200": "Proxy to Checklist To Do List"
+            },
+            {
+              "customfield_38608": "NA"
+            },
+            {
+              "customfield_27500": "[SFT_MPH] Tested with the latest ITG v.53.22603.74.0 with Hawkings2 fusion, the issue is not reproducible. Hence, we are closing the issue. PFA: NA cc: NA"
+            }
+          ],
+          "Reporter": "NA",
+          "Assignee": "NA",
+          "Created": "2026-01-14 03:11:28",
+          "Updated": "2026-01-21 07:26:49",
+          "Acceptance Criteria": "NA",
+          "Engineering Context": "This bug reports that the AIC module in the HPX app does not display suggested search terms below the search box as per the Figma design. The issue was not reproducible in later builds and was closed after verification."
+        },
+        {
+          "key": "HPXWC-41334",
+          "Jira ID": 8804766,
+          "Issue Key": "HPXWC-41334",
+          "Issue Type": "Bug",
+          "Priority": "Medium",
+          "Status": "Closed",
+          "Summary": "[SIO2457248] The mute cannot be opened in 'HPX/Audio' after connect Bluetooth headset.",
+          "Description": "Long Description: NA Platform: YaoMing_26C1_ARL&MTL Stage:SI ARL&MTL BIOS:B.04 ARL EC:31.07 MTL EC:32.07 OS: Win 11 Home&Pro 25H2(26200.7462) Build ID:26WW1YMZ6ad#SAB2#DAB2 Test device: NA Test units: SKU2#1DQ,SKU3#1KR Fail units: SKU2#1DQ,SKU3#1KR Fail Rate: 2 out of 2 units Fail Frequency: 6 out of 6 times Adhoc/Non-Adhoc: Non-Adhoc Expected results: The mute can be opened in 'HPX/Audio' after connect Bluetooth headset. Description: NA How to recover: Again enter the Audio page. HPX Version: 52.52552.14292. HPX Version: 50.52547.11766 is pass. When insert 3.5mm and type-c headset, the mute can be opened.",
+          "Steps to Reproduce": [
+            "1. Flash BIOS B.04 and DL ad image by GM way.",
+            "2. Launch HPX and click Audio.",
+            "3. After connect Bluetooth headset, the mute cannot be opened in Audio/Input.->issue"
+          ],
+          "Comments": [
+            {
+              "Author": "NA",
+              "Created": "2026-01-14T18:00:16.216+0000",
+              "Body": "NA"
+            },
+            {
+              "Author": "NA",
+              "Created": "2026-04-30T19:44:36.162+0000",
+              "Body": "The re-enter Audio page again can mute with BT headset and can mute from system tray."
+            }
+          ],
+          "Custom Fields": [
+            {
+              "customfield_11703": "Proxy to Checklist Tasks"
+            },
+            {
+              "customfield_10605": "2 High"
+            },
+            {
+              "customfield_43736": "*"
+            },
+            {
+              "customfield_43751": "open"
+            },
+            {
+              "customfield_12900": "ODM"
+            },
+            {
+              "customfield_21600": "AVX-Servo"
+            },
+            {
+              "customfield_22300": "Active"
+            },
+            {
+              "customfield_49800": "No"
+            },
+            {
+              "customfield_10006": "HPXWC-43889"
+            },
+            {
+              "customfield_10009": "1|ib22mg:"
+            },
+            {
+              "customfield_13004": "(PROD)Production"
+            },
+            {
+              "customfield_24200": "Proxy to Checklist To Do List"
+            },
+            {
+              "customfield_38608": "NA"
+            },
+            {
+              "customfield_27500": "The re-enter Audio page again can mute with BT headset and can mute from system tray."
+            },
+            {
+              "customfield_13555": "Other: See Comment"
+            }
+          ],
+          "Reporter": "NA",
+          "Assignee": "NA",
+          "Created": "2026-01-14 02:04:18",
+          "Updated": "2026-04-30 19:44:39",
+          "Acceptance Criteria": "NA",
+          "Engineering Context": "This bug describes an issue where the mute function cannot be enabled in HPX/Audio after connecting a Bluetooth headset. The problem is intermittent and can be temporarily resolved by re-entering the Audio page."
+        },
+        {
+          "key": "HPXWC-41333",
+          "Jira ID": 8804765,
+          "Issue Key": "HPXWC-41333",
+          "Issue Type": "Bug",
+          "Priority": "NA",
+          "Status": "Closed",
+          "Summary": "[SIO2457231] The source of input and output shows as unavailable and both presets and equalizers are lost in HP/Audio control.",
+          "Description": "Long Description: NA Platform: YaoMing_26C1_ARL&MTL Stage:SI ARL&MTL BIOS:B.04 ARL EC:31.07 MTL EC:32.07 OS: Win 11 Home&Pro 25H2(26200.7462) Build ID:26WW1YMZ6ad#SAB2#DAB2 Test units: SKU2#1DQ,SKU3#1KR Fail units: SKU3#1KR Fail Rate: 1 out of 2 units Fail Frequency: 2 out of 20 times Adhoc/Non-Adhoc: Non-Adhoc Expected results: The input and output sources should not show as unavailable and both presets and equalizers should not be lost. Description: NA How to recover: Restarting the HPX app can restore it after this issue occurred. HPX Version: 52.52552.14292. There isn't yellow bang in device manager, and the audio device work normal when issue occurred.",
+          "Steps to Reproduce": [
+            "1. Flash BIOS B.04 and DL ad image by GM way.",
+            "2. Launch HPX and click the 'Audio' on the Main Page.",
+            "3. Find the source of input and output shows as unavailable and both presets and equalizers are lost.->Issue"
+          ],
+          "Comments": [
+            {
+              "Author": "NA",
+              "Created": "2026-01-14T18:59:35.916+0000",
+              "Body": "dup of HPXWC-40569"
+            }
+          ],
+          "Custom Fields": [
+            {
+              "customfield_11703": "Proxy to Checklist Tasks"
+            },
+            {
+              "customfield_10605": "2 High"
+            },
+            {
+              "customfield_43736": "*"
+            },
+            {
+              "customfield_43751": "open"
+            },
+            {
+              "customfield_12900": "ODM"
+            },
+            {
+              "customfield_21600": "Consumer-QA"
+            },
+            {
+              "customfield_22300": "Active"
+            },
+            {
+              "customfield_49800": "No"
+            },
+            {
+              "customfield_10006": "HPXWC-9478"
+            },
+            {
+              "customfield_10009": "1|ib22m8:"
+            },
+            {
+              "customfield_13004": "(PROD)Production"
+            },
+            {
+              "customfield_24200": "Proxy to Checklist To Do List"
+            },
+            {
+              "customfield_38608": "NA"
+            },
+            {
+              "customfield_27500": "dup of HPXWC-40569"
+            },
+            {
+              "customfield_13555": "Duplicate"
+            }
+          ],
+          "Reporter": "NA",
+          "Assignee": "NA",
+          "Created": "2026-01-14 02:04:10",
+          "Updated": "2026-01-14 18:59:42",
+          "Acceptance Criteria": "NA",
+          "Engineering Context": "This bug reports that the input and output sources in HP/Audio control can become unavailable, causing presets and equalizers to be lost. The issue is a duplicate of HPXWC-40569 and can be resolved by restarting the HPX app."
+        },
+        {
+          "key": "HPXWC-41332",
+          "Jira ID": 8805101,
+          "Issue Key": "HPXWC-41332",
+          "Issue Type": "Epic",
+          "Priority": "Medium",
+          "Status": "Implementing",
+          "Summary": "HP System Information Integration into the HP app",
+          "Description": "Feature/Technology Overview: HP System Information is a utility that displays detailed hardware and firmware data for HP devices. Product Name & Number, Software Build Number, Total Memory, Processor Name, System BIOS version & date, Keyboard revision, Serial Number, Feature Byte, BIOS Credential Set. PRD for HP System Information App Migration into HP App: NA Background: This initiative is focused on integrating the standalone HP System Information app into the HP App, which is part of HP's strategy to provide a unified experience. Objective: Migrate HP System Information features into the HP App while preserving critical user interactions. Why It Matters: Enhances user experience by providing a centralized location for device information. Benefits to Company/Customers: Reduces redundancy, maintenance costs, and user confusion, thereby increasing customer satisfaction. Alignment with Vision/Strategy: Supports HPX consolidation and migration strategy, ensuring a unified ecosystem. Success Measurement: KPIs include: North Star: % of system info views inside HP App, Successful Diagnostics launches from HP App, Fn+Esc success rate for commercial users. Market segment(s): IT Administrators: Need fast access to device insights for support and troubleshooting. Commercial Users: Seek easy access to device diagnostics and information. Solution: UX / Prototypes: Key user flows include: Launch HP App → PC Device Page → System Info Section → View Details; Press Fn+Esc (Commercial) → HP App opens with System Info focused; Click Diagnostics link → PC Diagnostics UEFI App launches; Visual states covered: Loading, error notifications, partial data, and success messages. Key features: System Information module information embedded in PC Device Page; Display of all fields currently found in HP System Information; Link to the PC Diagnostics UEFI App for seamless transitions; Advanced button to access Windows System Information; Fn+Esc routing to the HP App for commercial users; Deep link to Product Information for reference; Serial Number - Audio Button. UI Screenshots: NA Assumptions: Value: Users will prefer accessing system information through the HP App. Usability: Users will adapt to the new interface without extensive retraining. Feasibility: Development can leverage existing technology with minimal additional resources. Release Plan: Mar 17th, production ready code using AAVA Platform.",
+          "Comments": [
+            {
+              "Author": "NA",
+              "Created": "2026-05-15T17:16:41.674+0000",
+              "Body": "NA"
+            }
+          ],
+          "Custom Fields": [
+            {
+              "customfield_11703": "Proxy to Checklist Tasks"
+            },
+            {
+              "customfield_37900": "No"
+            },
+            {
+              "customfield_37702": "No"
+            },
+            {
+              "customfield_43736": "*"
+            },
+            {
+              "customfield_43751": "open"
+            },
+            {
+              "customfield_21600": "Pphls -RisingPhoenix"
+            },
+            {
+              "customfield_22300": "Active"
+            },
+            {
+              "customfield_49800": "NA"
+            },
+            {
+              "customfield_24200": "Proxy to Checklist To Do List"
+            },
+            {
+              "customfield_38608": "NA"
+            },
+            {
+              "customfield_13541": "PSSW"
+            },
+            {
+              "customfield_37703": "KTLO"
+            },
+            {
+              "customfield_36458": "Yes"
+            },
+            {
+              "customfield_13520": "Feature Introduction"
+            },
+            {
+              "customfield_14384": "Feature"
+            },
+            {
+              "customfield_10005": "HP System Information Integration into HPX"
+            },
+            {
+              "customfield_10007": "In Progress"
+            },
+            {
+              "customfield_10008": "ghx-label-11"
+            }
+          ],
+          "Reporter": "NA",
+          "Assignee": "NA",
+          "Created": "2026-01-13 22:24:55",
+          "Updated": "2026-07-16 14:54:13",
+          "Acceptance Criteria": "NA",
+          "Engineering Context": "This Epic tracks the integration of the HP System Information utility into the HP App, aiming to unify device information access and reduce maintenance overhead. The comments detail ongoing development, dependencies on design updates, and coordination across teams for migration and feature alignment."
+        }
+      ]
+    },
+    {
+      "batch_number": 5,
+      "timestamp": "2026-07-21T09:21:36.121486+00:00",
+      "total_issues": 4,
+      "ticket_ids": [
+        "HPXWC-42283",
+        "HPXWC-42282",
+        "HPXWC-42281",
+        "HPXWC-42280"
+      ],
+      "jira_summaries": [
+        {
+          "key": "HPXWC-42283",
+          "Issue Key": "HPXWC-42283",
+          "Issue Type": "Bug",
+          "Summary": "[SIO2465970] 'Battery Manager' no show in HPX.",
+          "Description": "*Long Description:* \r\nNA",
+          "Platform": "Niklas",
+          "Stage": "SI",
+          "OS": "Win11 26H1(28000.1)",
+          "Build ID": "26WW0NIZRab#SABA#DABA",
+          "BIOS": "A.03",
+          "Fail rate": "2 out of 2 units",
+          "Fail time": "4 out of 4 times",
+          "Test units": "B61-FB9/FBH",
+          "HPX": "52.52602.670",
+          "Adhoc/Non-Adhoc": "Non Adhoc",
+          "Steps to Reproduce": [
+            "1. GM latest image, went through OOBE and boot into OS.",
+            "2. Open HPX with connecting internet.",
+            "3. Select Device.",
+            "4. Found there is no 'Battery Manager' show in it."
+          ],
+          "Engineering Context": "'Battery Manager' feature missing in HPX on Niklas platform; confirmed by steps and notes. Issue closed as related SIO ticket was closed.",
+          "Status": "Closed",
+          "Priority": "Medium",
+          "Story Points": 1.0,
+          "Fix Version": "NA",
+          "Acceptance Criteria": "NA",
+          "Relationships": {
+            "Epic Link": "HPXWC-43379",
+            "Children": "NA"
+          },
+          "Traceability": {
+            "Reporter": "NA",
+            "Assignee": "NA",
+            "Created": "2026-02-23 04:02:43",
+            "Updated": "2026-05-07 10:21:11"
+          },
+          "Comments": [
+            {
+              "Author": "NA",
+              "Body": "NA"
+            },
+            {
+              "Author": "NA",
+              "Body": "NA"
+            },
+            {
+              "Author": "NA",
+              "Body": "NA"
+            },
+            {
+              "Author": "NA",
+              "Body": "NA"
+            },
+            {
+              "Author": "NA",
+              "Body": "NA"
+            },
+            {
+              "Author": "NA",
+              "Body": "NA"
+            }
+          ],
+          "Custom Fields": {
+            "customfield_11703": "Proxy to Checklist Tasks",
+            "customfield_10605": "2 High",
+            "customfield_43736": "*",
+            "customfield_43751": "open",
+            "customfield_13904": "5_*:*_1_*:*_2602627318_*|*_6_*:*_1_*:*_0_*|*_13401_*:*_1_*:*_2939318115_*|*_10300_*:*_1_*:*_787963087",
+            "customfield_13004": "(PROD)Production",
+            "customfield_12900": "ODM",
+            "customfield_21600": "SysCtrl - Astra",
+            "customfield_49800": "No",
+            "customfield_22300": "Active",
+            "customfield_38608": "NA",
+            "customfield_27500": "[SFT_MPH] we are closing this issue because the related SIO ticket is already closed."
+          }
+        },
+        {
+          "key": "HPXWC-42282",
+          "Issue Key": "HPXWC-42282",
+          "Issue Type": "Bug",
+          "Summary": "[SIO2465969] HPX would auto exit after turn on 'Alert options' then clicked 'Restore default'.",
+          "Description": "*Long Description:* \r\nNA",
+          "Platform": "Niklas",
+          "Stage": "SI",
+          "OS": "Win11 26H1(28000.1)",
+          "Build ID": "26WW0NIZRab#SABA#DABA",
+          "BIOS": "A.03",
+          "Fail rate": "1 out of 2 units",
+          "Fail time": "1 out of 10 times",
+          "Test units": "B61-FB9",
+          "HPX": "52.52602.670",
+          "Adhoc/Non-Adhoc": "Non Adhoc",
+          "Steps to Reproduce": [
+            "1. GM latest image, went through OOBE and boot into OS.",
+            "2. Open HPX with connect internet, select 'Well-being' item.",
+            "3. Turn on 'Alert options' then clicked 'Restore default'.",
+            "4. Found HPX would auto exit."
+          ],
+          "Engineering Context": "HPX auto-exits after enabling 'Alert options' and clicking 'Restore default' in Well-being. Issue monitored, retested, and closed after not reproducible in later builds.",
+          "Status": "Closed",
+          "Priority": "Medium",
+          "Story Points": "NA",
+          "Fix Version": "NA",
+          "Acceptance Criteria": "NA",
+          "Relationships": {
+            "Epic Link": "HPXWC-43397",
+            "Children": "NA"
+          },
+          "Traceability": {
+            "Reporter": "NA",
+            "Assignee": "NA",
+            "Created": "2026-02-23 04:02:41",
+            "Updated": "2026-05-20 03:35:56"
+          },
+          "Comments": [
+            {
+              "Author": "NA",
+              "Body": "NA"
+            },
+            {
+              "Author": "NA",
+              "Body": "NA"
+            },
+            {
+              "Author": "NA",
+              "Body": "NA"
+            },
+            {
+              "Author": "NA",
+              "Body": "NA"
+            },
+            {
+              "Author": "NA",
+              "Body": "NA"
+            }
+          ],
+          "Custom Fields": {
+            "customfield_11703": "Proxy to Checklist Tasks",
+            "customfield_10605": "2 High",
+            "customfield_43736": "*",
+            "customfield_43751": "open",
+            "customfield_13904": "6_*:*_1_*:*_0_*|*_10300_*:*_1_*:*_601438087_*|*_10201_*:*_1_*:*_6131312124",
+            "customfield_13004": "(PROD)Production",
+            "customfield_12900": "ODM",
+            "customfield_21600": "TPE Development",
+            "customfield_49800": "No",
+            "customfield_22300": "Active",
+            "customfield_38608": "NA",
+            "customfield_27500": "NA"
+          }
+        },
+        {
+          "key": "HPXWC-42281",
+          "Issue Key": "HPXWC-42281",
+          "Issue Type": "Bug",
+          "Summary": "[SIO2465950] Cannot adjust brightness after turn on Gesture in HPX then slide finger from up to down on left area of touchpad.",
+          "Description": "*Long Description:* \r\nNA",
+          "Platform": "Niklas",
+          "Stage": "SI",
+          "OS": "Win11 26H1(28000.1)",
+          "Build ID": "26WW0NIZRab#SABA#DABA",
+          "BIOS": "A.03",
+          "Fail rate": "2 out of 2 units",
+          "Fail time": "4 out of 20 times",
+          "Test units": "B61-FB9/FBH",
+          "Adhoc/Non-Adhoc": "Non Adhoc",
+          "Steps to Reproduce": [
+            "1. GM latest image, went through OOBE and boot into OS.",
+            "2. Open HPX with connecting internet.",
+            "3. Select Device -> Touchpad, turn on 'Enable gesture control'.",
+            "4. Slide finger from up to down on left area of touchpad.",
+            "5. Found cannot adjust brightness."
+          ],
+          "Engineering Context": "Brightness cannot be adjusted using gesture control on touchpad in HPX. Issue transferred to touchpad vendor, retested, and closed after not reproducible in later builds.",
+          "Status": "Closed",
+          "Priority": "Medium",
+          "Story Points": "NA",
+          "Fix Version": "NA",
+          "Acceptance Criteria": "NA",
+          "Relationships": {
+            "Epic Link": "HPXWC-41607",
+            "Children": "HPXWC-43437, HPXWC-43528"
+          },
+          "Traceability": {
+            "Reporter": "NA",
+            "Assignee": "NA",
+            "Created": "2026-02-23 02:02:48",
+            "Updated": "2026-05-15 01:02:55"
+          },
+          "Comments": [
+            {
+              "Author": "NA",
+              "Body": "NA"
+            },
+            {
+              "Author": "NA",
+              "Body": "NA"
+            },
+            {
+              "Author": "NA",
+              "Body": "NA"
+            },
+            {
+              "Author": "NA",
+              "Body": "NA"
+            }
+          ],
+          "Custom Fields": {
+            "customfield_11703": "Proxy to Checklist Tasks",
+            "customfield_10605": "2 High",
+            "customfield_43736": "*",
+            "customfield_43751": "open",
+            "customfield_13904": "6_*:*_1_*:*_0_*|*_10300_*:*_1_*:*_606055263_*|*_10201_*:*_1_*:*_1491554340",
+            "customfield_13004": "(PROD)Production",
+            "customfield_12900": "ODM",
+            "customfield_21600": "TPE Development",
+            "customfield_49800": "No",
+            "customfield_22300": "Active",
+            "customfield_38608": "NA",
+            "customfield_27500": "NA"
+          }
+        },
+        {
+          "key": "HPXWC-42280",
+          "Issue Key": "HPXWC-42280",
+          "Issue Type": "Bug",
+          "Summary": "[SIO2465949] Cannot dim background windows after turn on 'Focus mode' then pressed Win Key to call out startmenu.",
+          "Description": "*Long Description:* \r\nNA",
+          "Platform": "Niklas",
+          "Stage": "SI",
+          "OS": "Win11 26H1(28000.1)",
+          "Build ID": "26WW0NIZRab#SABA#DABA",
+          "BIOS": "A.03",
+          "Fail rate": "1 out of 2 units",
+          "Fail time": "1 out of 4 times",
+          "Test units": "B61-FB9/FBH",
+          "Fail units": "B61-FBH",
+          "Adhoc/Non-Adhoc": "Non Adhoc",
+          "Steps to Reproduce": [
+            "1. GM latest image, went through OOBE and boot into OS.",
+            "2. Open HPX with connecting internet.",
+            "3. Select Device -> System Control.",
+            "4. Turn on 'Focus mode'.",
+            "5. Pressed pressed Win Key to call out startmenu.",
+            "6. Found cannot dim background windows."
+          ],
+          "Engineering Context": "Failure to dim background windows after enabling 'Focus mode' and pressing Win Key. Issue monitored, retested, and closed as design limitation with no fix planned.",
+          "Status": "Closed",
+          "Priority": "Medium",
+          "Story Points": "NA",
+          "Fix Version": "NA",
+          "Acceptance Criteria": "NA",
+          "Relationships": {
+            "Epic Link": "HPXWC-43397",
+            "Children": "NA"
+          },
+          "Traceability": {
+            "Reporter": "NA",
+            "Assignee": "NA",
+            "Created": "2026-02-23 02:02:46",
+            "Updated": "2026-04-23 02:27:20"
+          },
+          "Comments": [
+            {
+              "Author": "NA",
+              "Body": "NA"
+            },
+            {
+              "Author": "NA",
+              "Body": "NA"
+            },
+            {
+              "Author": "NA",
+              "Body": "NA"
+            },
+            {
+              "Author": "NA",
+              "Body": "NA"
+            },
+            {
+              "Author": "NA",
+              "Body": "NA"
+            },
+            {
+              "Author": "NA",
+              "Body": "NA"
+            }
+          ],
+          "Custom Fields": {
+            "customfield_11703": "Proxy to Checklist Tasks",
+            "customfield_10605": "2 High",
+            "customfield_43736": "*",
+            "customfield_43751": "open",
+            "customfield_13904": "5_*:*_1_*:*_61627787_*|*_6_*:*_1_*:*_0_*|*_13401_*:*_1_*:*_821554_*|*_10300_*:*_1_*:*_608657265_*|*_10201_*:*_1_*:*_4427967035",
+            "customfield_13004": "(PROD)Production",
+            "customfield_12900": "ODM",
+            "customfield_21600": "TPE Development",
+            "customfield_49800": "No",
+            "customfield_22300": "Active",
+            "customfield_38608": "NA",
+            "customfield_27500": "NA"
+          }
+        }
+      ]
+    }
+  ],
+  "total_batches_uploaded": 5,
+  "total_ticket_summaries_uploaded": 21,
+  "created_at": "2026-07-21T09:15:47.186911+00:00",
+  "last_updated": "2026-07-21T09:21:36.121565+00:00"
+}
